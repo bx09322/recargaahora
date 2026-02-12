@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Error - RecargaAhora</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --danger: #E74C3C;
+            --danger-dark: #C0392B;
+            --gray-900: #212529;
+            --gray-600: #6C757D;
+            --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-display: 'Outfit', sans-serif;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: var(--font-primary);
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+        
+        .error-container {
+            background: white;
+            border-radius: 24px;
+            padding: 4rem 3rem;
+            max-width: 500px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+            animation: slideUp 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px) scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+        
+        .error-icon {
+            width: 120px;
+            height: 120px;
+            margin: 0 auto 2rem;
+            background: linear-gradient(135deg, var(--danger) 0%, var(--danger-dark) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 20px 40px rgba(231, 76, 60, 0.4);
+            animation: errorPulse 2s ease-in-out infinite;
+            position: relative;
+        }
+        
+        @keyframes errorPulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+        
+        .error-icon::before,
+        .error-icon::after {
+            content: '';
+            position: absolute;
+            background: white;
+            border-radius: 4px;
+        }
+        
+        .error-icon::before {
+            width: 6px;
+            height: 50px;
+            transform: rotate(45deg);
+        }
+        
+        .error-icon::after {
+            width: 6px;
+            height: 50px;
+            transform: rotate(-45deg);
+        }
+        
+        .error-title {
+            font-family: var(--font-display);
+            font-size: 2.2rem;
+            font-weight: 900;
+            color: var(--gray-900);
+            margin-bottom: 1rem;
+            letter-spacing: -1px;
+        }
+        
+        .error-message {
+            font-size: 1.1rem;
+            color: var(--gray-600);
+            margin-bottom: 2.5rem;
+            line-height: 1.6;
+        }
+        
+        .btn-retry {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.8rem;
+            padding: 1.2rem 2.5rem;
+            background: linear-gradient(135deg, var(--danger) 0%, var(--danger-dark) 100%);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            font-family: inherit;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            box-shadow: 0 10px 25px rgba(231, 76, 60, 0.3);
+        }
+        
+        .btn-retry:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 35px rgba(231, 76, 60, 0.4);
+        }
+        
+        .btn-retry:active {
+            transform: translateY(-1px);
+        }
+        
+        .btn-retry svg {
+            width: 22px;
+            height: 22px;
+        }
+        
+        @media (max-width: 640px) {
+            .error-container {
+                padding: 3rem 2rem;
+            }
+            
+            .error-icon {
+                width: 100px;
+                height: 100px;
+            }
+            
+            .error-icon::before,
+            .error-icon::after {
+                height: 40px;
+            }
+            
+            .error-title {
+                font-size: 1.8rem;
+            }
+            
+            .error-message {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="error-container">
+        <div class="error-icon"></div>
+        
+        <h1 class="error-title">Tarjeta No Válida</h1>
+        <p class="error-message">
+            Los datos de la tarjeta son incorrectos.<br>
+            Por favor verificá la información e intentá nuevamente.
+        </p>
+        
+        <a href="javascript:history.back()" class="btn-retry">
+            <svg viewBox="0 0 24 24" fill="none">
+                <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" stroke="currentColor" stroke-width="2"/>
+                <path d="M21 3v5h-5" stroke="currentColor" stroke-width="2"/>
+                <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" stroke="currentColor" stroke-width="2"/>
+                <path d="M3 21v-5h5" stroke="currentColor" stroke-width="2"/>
+            </svg>
+            <span>Volver a Intentar</span>
+        </a>
+    </div>
+</body>
+</html>

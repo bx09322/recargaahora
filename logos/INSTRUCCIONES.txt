@@ -1,0 +1,12 @@
+COLOCA AQUÍ LOS SIGUIENTES LOGOS EN FORMATO .PNG:
+
+✅ claro.png
+✅ personal.png
+✅ movistar.png
+✅ tuenti.png
+✅ sube.png
+✅ directv.png
+✅ edenor.png
+✅ antina.png
+
+Los demás servicios usan gradientes (no necesitan imagen).

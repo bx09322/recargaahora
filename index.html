@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="RecargaAhora - La plataforma más moderna de Argentina para recargas y servicios">
+    <title>RecargaAhora ✨ - Recargas y Servicios Premium</title>
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17949837009"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@600;700;800;900&family=Space+Grotesk:wght@700;800;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ANIMATED BACKGROUND -->
+    <div class="animated-bg">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+        <div class="gradient-orb orb-4"></div>
+    </div>
+
+    <!-- LOADER ULTRA PREMIUM -->
+    <div id="pageLoader" class="page-loader">
+        <div class="loader-box">
+            <div class="loader-ring-container">
+                <div class="loader-ring ring-1"></div>
+                <div class="loader-ring ring-2"></div>
+                <div class="loader-ring ring-3"></div>
+                <div class="loader-center">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M13 2L3 14h8l-1 8 10-12h-8l1-8z" fill="currentColor"/>
+                    </svg>
+                </div>
+            </div>
+            <h3 class="loader-title">RecargaAhora</h3>
+            <p class="loader-subtitle">Cargando experiencia premium...</p>
+            <div class="loader-bar">
+                <div class="loader-bar-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- LOGIN SCREEN ULTRA -->
+    <div id="loginScreen" class="screen active">
+        <div class="login-scene">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+                <div class="shape shape-5"></div>
+            </div>
+
+            <div class="login-card">
+                <div class="login-header-section">
+                    <div class="brand-logo-mega">
+                        <div class="logo-rings">
+                            <div class="logo-ring"></div>
+                            <div class="logo-ring"></div>
+                        </div>
+                        <div class="logo-center">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path d="M13 2L3 14h8l-1 8 10-12h-8l1-8z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h1 class="mega-title">Recarga<span class="highlight-text">Ahora</span></h1>
+                    <p class="mega-subtitle">Tu plataforma premium de confianza</p>
+                    <div class="decorative-line"></div>
+                </div>
+
+                <form id="loginForm" class="ultra-form">
+                    <div class="input-group">
+                        <label class="input-label">Nombre Completo</label>
+                        <div class="input-wrapper">
+                            <div class="input-icon-box">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="2"/>
+                                    <circle cx="12" cy="7" r="4" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                            </div>
+                            <input type="text" id="loginNombre" placeholder="Juan Pérez" required minlength="3" class="ultra-input">
+                            <div class="input-shine"></div>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label class="input-label">DNI</label>
+                        <div class="input-wrapper">
+                            <div class="input-icon-box">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" stroke="currentColor" stroke-width="2"/>
+                                    <polyline points="14 2 14 8 20 8" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                            </div>
+                            <input type="text" id="loginDni" placeholder="12345678" required maxlength="8" class="ultra-input">
+                            <div class="input-shine"></div>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label class="input-label">Contraseña</label>
+                        <div class="input-wrapper">
+                            <div class="input-icon-box">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <rect x="3" y="11" width="18" height="11" rx="2" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M7 11V7a5 5 0 0 1 10 0v4" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                            </div>
+                            <input type="password" id="loginPassword" placeholder="Ingresá tu contraseña" required minlength="6" class="ultra-input">
+                            <button type="button" class="password-toggle" tabindex="-1">
+                                <svg class="eye-open" viewBox="0 0 24 24" fill="none">
+                                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" stroke="currentColor" stroke-width="2"/>
+                                    <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                                <svg class="eye-closed" viewBox="0 0 24 24" fill="none">
+                                    <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24" stroke="currentColor" stroke-width="2"/>
+                                    <line x1="1" y1="1" x2="23" y2="23" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                            </button>
+                            <div class="input-shine"></div>
+                        </div>
+                    </div>
+
+                    <div class="form-extras">
+                        <label class="custom-checkbox">
+                            <input type="checkbox" name="remember" checked>
+                            <span class="checkbox-box">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <polyline points="20 6 9 17 4 12" stroke="currentColor" stroke-width="3"/>
+                                </svg>
+                            </span>
+                            <span class="checkbox-text">Mantener sesión iniciada</span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="ultra-button">
+                        <span class="button-bg"></span>
+                        <span class="button-content">
+                            <span>Ingresar a mi Cuenta</span>
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.5"/>
+                            </svg>
+                        </span>
+                    </button>
+                </form>
+
+                <div class="trust-badges">
+                    <div class="trust-badge">
+                        <div class="badge-icon">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <rect x="3" y="11" width="18" height="11" rx="2" stroke="currentColor" stroke-width="2"/>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <span>SSL Seguro</span>
+                    </div>
+                    <div class="trust-badge">
+                        <div class="badge-icon">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <span>Certificado</span>
+                    </div>
+                    <div class="trust-badge">
+                        <div class="badge-icon">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z" stroke="currentColor" stroke-width="2"/>
+                                <path d="M2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <span>Encriptado</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- DASHBOARD SCREEN ULTRA -->
+    <div id="dashboardScreen" class="screen">
+        <!-- Premium Header -->
+        <header class="premium-header">
+            <div class="header-glow-line"></div>
+            <div class="header-content">
+                <div class="brand-section">
+                    <div class="brand-icon">
+                        <div class="icon-glow"></div>
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M13 2L3 14h8l-1 8 10-12h-8l1-8z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <div class="brand-info">
+                        <h2>RecargaAhora</h2>
+                        <span>Premium Platform</span>
+                    </div>
+                </div>
+
+                <div class="header-actions">
+                    <div class="points-widget">
+                        <div class="points-icon">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <div class="points-data">
+                            <span class="points-label">Tus Puntos</span>
+                            <span class="points-number" id="userPoints">0</span>
+                        </div>
+                    </div>
+                    
+                    <div class="user-widget">
+                        <div class="user-avatar-box" id="userAvatar">U</div>
+                        <div class="user-data">
+                            <span class="user-name" id="userName">Usuario</span>
+                            <span class="user-id" id="userDni">DNI: -</span>
+                        </div>
+                    </div>
+
+                    <button type="button" class="logout-btn" id="logoutBtn">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        <span>Salir</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Ultra Tabs -->
+        <div class="ultra-tabs">
+            <div class="tabs-wrapper">
+                <div class="tab-indicator"></div>
+                <button type="button" class="ultra-tab active" data-section="recargas">
+                    <div class="tab-icon">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <rect x="5" y="2" width="14" height="20" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <line x1="12" y1="18" x2="12" y2="18" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <span class="tab-text">Recargas</span>
+                </button>
+                <button type="button" class="ultra-tab" data-section="servicios">
+                    <div class="tab-icon">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M13 2L3 14h8l-1 8 10-12h-8l1-8z" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <span class="tab-text">Servicios</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Main Content Ultra -->
+        <main class="ultra-content">
+            <!-- SECCIÓN RECARGAS -->
+            <div id="recargasSection" class="content-panel active">
+                <div class="panel-wrapper">
+                    <!-- Hero Section -->
+                    <div class="hero-section">
+                        <div class="hero-badge">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path d="M13 2L3 14h8l-1 8 10-12h-8l1-8z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <h1 class="hero-title">Recargas <span class="gradient-word">Instantáneas</span></h1>
+                        <p class="hero-text">Recargá tu celular, SUBE o TV en segundos con la mejor tecnología</p>
+                        
+                        <div class="rewards-banner">
+                            <div class="rewards-icon-container">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="currentColor"/>
+                                </svg>
+                            </div>
+                            <div class="rewards-content">
+                                <strong>¡Ganás puntos con cada recarga!</strong>
+                                <p>Acumulás el <span class="highlight-gold">30%</span> del valor de tu compra en puntos</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Celulares -->
+                    <div class="service-category">
+                        <div class="category-header">
+                            <div class="category-icon-mega phone-color">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <rect x="5" y="2" width="14" height="20" rx="2" stroke="currentColor" stroke-width="2"/>
+                                    <line x1="12" y1="18" x2="12" y2="18" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                            </div>
+                            <div class="category-text">
+                                <h3>Recargas de Celular</h3>
+                                <p>Saldo y paquetes de datos al instante</p>
+                            </div>
+                        </div>
+                        
+                        <div class="services-mega-grid">
+                            <button class="mega-card" data-service="claro">
+                                <div class="card-shine"></div>
+                                <div class="card-glow"></div>
+                                <div class="mega-logo">
+                                    <img src="logos/claro.png" alt="Claro">
+                                </div>
+                                <div class="card-info">
+                                    <h4>Claro</h4>
+                                    <p>Saldo y paquetes</p>
+                                </div>
+                                <div class="card-arrow">
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.5"/>
+                                    </svg>
+                                </div>
+                            </button>
+
+                            <button class="mega-card" data-service="personal">
+                                <div class="card-shine"></div>
+                                <div class="card-glow"></div>
+                                <div class="mega-logo">
+                                    <img src="logos/perso.png" alt="Personal">
+                                </div>
+                                <div class="card-info">
+                                    <h4>Personal</h4>
+                                    <p>Saldo y paquetes</p>
+                                </div>
+                                <div class="card-arrow">
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.5"/>
+                                    </svg>
+                                </div>
+                            </button>
+
+                            <button class="mega-card" data-service="movistar">
+                                <div class="card-shine"></div>
+                                <div class="card-glow"></div>
+                                <div class="mega-logo">
+                                    <img src="logos/movismo.png" alt="Movistar">
+                                </div>
+                                <div class="card-info">
+                                    <h4>Movistar</h4>
+                                    <p>Saldo y paquetes</p>
+                                </div>
+                                <div class="card-arrow">
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.5"/>
+                                    </svg>
+                                </div>
+                            </button>
+
+                            <button class="mega-card" data-service="tuenti">
+                                <div class="card-shine"></div>
+                                <div class="card-glow"></div>
+                                <div class="mega-logo">
+                                    <img src="logos/tues.png" alt="Tuenti">
+                                </div>
+                                <div class="card-info">
+                                    <h4>Tuenti</h4>
+                                    <p>Saldo y paquetes</p>
+                                </div>
+                                <div class="card-arrow">
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.5"/>
+                                    </svg>
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- SUBE -->
+                    <div class="service-category sube-featured">
+                        <div class="category-header">
+                            <div class="category-icon-mega sube-color">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <rect x="1" y="4" width="22" height="16" rx="2" stroke="currentColor" stroke-width="2"/>
+                                    <line x1="1" y1="10" x2="23" y2="10" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                            </div>
+                            <div class="category-text">
+                                <h3>Tarjeta SUBE</h3>
+                                <p>Cargá tu tarjeta de transporte público</p>
+                            </div>
+                        </div>
+                        
+                        <div class="services-mega-grid">
+                            <button class="mega-card sube-card-special" data-service="sube">
+                                <div class="card-shine"></div>
+                                <div class="card-glow sube-glow"></div>
+                                <div class="mega-logo">
+                                    <img src="logos/sube.png" alt="SUBE">
+                                </div>
+                                <div class="card-info">
+                                    <h4>SUBE</h4>
+                                    <p>Tarjeta de transporte</p>
+                                </div>
+                                <div class="card-arrow">
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.5"/>
+                                    </svg>
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- TV -->
+                    <div class="service-category">
+                        <div class="category-header">
+                            <div class="category-icon-mega tv-color">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <rect x="2" y="7" width="20" height="15" rx="2" stroke="currentColor" stroke-width="2"/>
+                                    <polyline points="17 2 12 7 7 2" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                            </div>
+                            <div class="category-text">
+                                <h3>TV y Streaming</h3>
+                                <p>Servicios de televisión prepago</p>
+                            </div>
+                        </div>
+                        
+                        <div class="services-mega-grid">
+                            <button class="mega-card" data-service="directv">
+                                <div class="card-shine"></div>
+                                <div class="card-glow"></div>
+                                <div class="mega-logo">
+                                    <img src="logos/dtva.png" alt="DirecTV">
+                                </div>
+                                <div class="card-info">
+                                    <h4>DirecTV</h4>
+                                    <p>TV Prepago</p>
+                                </div>
+                                <div class="card-arrow">
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.5"/>
+                                    </svg>
+                                </div>
+                            </button>
+
+                            <button class="mega-card" data-service="flow">
+                                <div class="card-shine"></div>
+                                <div class="card-glow"></div>
+                                <div class="mega-logo flow-logo-text">FLOW</div>
+                                <div class="card-info">
+                                    <h4>Flow</h4>
+                                    <p>TV Prepago</p>
+                                </div>
+                                <div class="card-arrow">
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.5"/>
+                                    </svg>
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SECCIÓN SERVICIOS -->
+            <div id="serviciosSection" class="content-panel">
+                <div class="panel-wrapper">
+                    <div class="hero-section">
+                        <div class="hero-badge">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path d="M13 2L3 14h8l-1 8 10-12h-8l1-8z" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <h1 class="hero-title">Pago de <span class="gradient-word">Servicios</span></h1>
+                        <p class="hero-text">Pagá todos tus servicios en un solo lugar, rápido y seguro</p>
+                    </div>
+
+                    <!-- Electricidad -->
+                    <div class="service-category">
+                        <div class="category-header">
+                            <div class="category-icon-mega electric-color">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <path d="M13 2L3 14h8l-1 8 10-12h-8l1-8z" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                            </div>
+                            <div class="category-text">
+                                <h3>Electricidad</h3>
+                                <p>Empresas distribuidoras de energía</p>
+                            </div>
+                        </div>
+                        
+                        <div class="services-mega-grid">
+                            <button class="mega-card" data-service="edenor">
+                                <div class="card-shine"></div>
+                                <div class="card-glow"></div>
+                                <div class="mega-logo">
+                                    <img src="logos/edenor.png" alt="Edenor">
+                                </div>
+                                <div class="card-info">
+                                    <h4>Edenor</h4>
+                                    <p>Distribuidora Norte</p>
+                                </div>
+                                <div class="card-arrow">
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.5"/>
+                                    </svg>
+                                </div>
+                            </button>
+
+                            <button class="mega-card" data-service="edesur">
+                                <div class="card-shine"></div>
+                                <div class="card-glow"></div>
+                                <div class="mega-logo edesur-logo-text">EDESUR</div>
+                                <div class="card-info">
+                                    <h4>Edesur</h4>
+                                    <p>Distribuidora Sur</p>
+                                </div>
+                                <div class="card-arrow">
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.5"/>
+                                    </svg>
+                                </div>
+                            </button>
+
+                            <button class="mega-card" data-service="edelap">
+                                <div class="card-shine"></div>
+                                <div class="card-glow"></div>
+                                <div class="mega-logo edelap-logo-text">EDELAP</div>
+                                <div class="card-info">
+                                    <h4>Edelap</h4>
+                                    <p>La Plata</p>
+                                </div>
+                                <div class="card-arrow">
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.5"/>
+                                    </svg>
+                                </div>
+                            </button>
+
+                            <button class="mega-card" data-service="mide">
+                                <div class="card-shine"></div>
+                                <div class="card-glow"></div>
+                                <div class="mega-logo mide-logo-text">MIDE</div>
+                                <div class="card-info">
+                                    <h4>MIDE</h4>
+                                    <p>Medidor Integrado</p>
+                                </div>
+                                <div class="card-arrow">
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.5"/>
+                                    </svg>
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Gas -->
+                    <div class="service-category">
+                        <div class="category-header">
+                            <div class="category-icon-mega gas-color">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <path d="M3 3v18h18" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M18.7 8c-1 0-1.4.5-1.4 2s.5 2 1.4 2 1.4-.5 1.4-2-.5-2-1.4-2z" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                            </div>
+                            <div class="category-text">
+                                <h3>Gas Natural</h3>
+                                <p>Distribuidoras de gas por red</p>
+                            </div>
+                        </div>
+                        
+                        <div class="services-mega-grid">
+                            <button class="mega-card" data-service="metrogas">
+                                <div class="card-shine"></div>
+                                <div class="card-glow"></div>
+                                <div class="mega-logo metrogas-logo-text">METROGAS</div>
+                                <div class="card-info">
+                                    <h4>Metrogas</h4>
+                                    <p>Gas Metropolitana</p>
+                                </div>
+                                <div class="card-arrow">
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.5"/>
+                                    </svg>
+                                </div>
+                            </button>
+
+                            <button class="mega-card" data-service="naturgy">
+                                <div class="card-shine"></div>
+                                <div class="card-glow"></div>
+                                <div class="mega-logo naturgy-logo-text">NATURGY</div>
+                                <div class="card-info">
+                                    <h4>Naturgy</h4>
+                                    <p>Gas Natural</p>
+                                </div>
+                                <div class="card-arrow">
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.5"/>
+                                    </svg>
+                                </div>
+                            </button>
+
+                            <button class="mega-card" data-service="camuzzi">
+                                <div class="card-shine"></div>
+                                <div class="card-glow"></div>
+                                <div class="mega-logo camuzzi-logo-text">CAMUZZI</div>
+                                <div class="card-info">
+                                    <h4>Camuzzi</h4>
+                                    <p>Gas del Sur</p>
+                                </div>
+                                <div class="card-arrow">
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.5"/>
+                                    </svg>
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Agua -->
+                    <div class="service-category">
+                        <div class="category-header">
+                            <div class="category-icon-mega water-color">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                            </div>
+                            <div class="category-text">
+                                <h3>Agua Potable</h3>
+                                <p>Empresas de agua y saneamiento</p>
+                            </div>
+                        </div>
+                        
+                        <div class="services-mega-grid">
+                            <button class="mega-card" data-service="aysa">
+                                <div class="card-shine"></div>
+                                <div class="card-glow"></div>
+                                <div class="mega-logo aysa-logo-text">AYSA</div>
+                                <div class="card-info">
+                                    <h4>AySA</h4>
+                                    <p>Agua y Saneamiento</p>
+                                </div>
+                                <div class="card-arrow">
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.5"/>
+                                    </svg>
+                                </div>
+                            </button>
+
+                            <button class="mega-card" data-service="absa">
+                                <div class="card-shine"></div>
+                                <div class="card-glow"></div>
+                                <div class="mega-logo absa-logo-text">ABSA</div>
+                                <div class="card-info">
+                                    <h4>ABSA</h4>
+                                    <p>Aguas Bonaerenses</p>
+                                </div>
+                                <div class="card-arrow">
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.5"/>
+                                    </svg>
+                                </div>
+                            </button>
+
+                            <button class="mega-card" data-service="antina">
+                                <div class="card-shine"></div>
+                                <div class="card-glow"></div>
+                                <div class="mega-logo">
+                                    <img src="logos/anti.png" alt="Antina">
+                                </div>
+                                <div class="card-info">
+                                    <h4>Antina</h4>
+                                    <p>Agua del Norte</p>
+                                </div>
+                                <div class="card-arrow">
+                                    <svg viewBox="0 0 24 24" fill="none">
+                                        <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.5"/>
+                                    </svg>
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- MODAL SERVICIO ULTRA -->
+    <div id="servicioModal" class="ultra-modal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-container">
+            <button type="button" class="modal-closer" id="closeServicio">
+                <svg viewBox="0 0 24 24" fill="none">
+                    <line x1="18" y1="6" x2="6" y2="18" stroke="currentColor" stroke-width="2"/>
+                    <line x1="6" y1="6" x2="18" y2="18" stroke="currentColor" stroke-width="2"/>
+                </svg>
+            </button>
+
+            <div class="modal-top">
+                <div class="modal-service-logo" id="servicioServiceLogo"></div>
+                <h2 id="servicioServiceName">Servicio</h2>
+            </div>
+
+            <form id="servicioForm" class="modal-ultra-form">
+                <div id="camposServicio"></div>
+
+                <button type="submit" class="ultra-button">
+                    <span class="button-bg"></span>
+                    <span class="button-content">
+                        <span>Continuar al Pago</span>
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.5"/>
+                        </svg>
+                    </span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL PAGO ULTRA -->
+    <div id="pagoModal" class="ultra-modal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-container modal-wide">
+            <button type="button" class="modal-closer" id="closePago">
+                <svg viewBox="0 0 24 24" fill="none">
+                    <line x1="18" y1="6" x2="6" y2="18" stroke="currentColor" stroke-width="2"/>
+                    <line x1="6" y1="6" x2="18" y2="18" stroke="currentColor" stroke-width="2"/>
+                </svg>
+            </button>
+
+            <div class="modal-top">
+                <div class="secure-badge">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <rect x="3" y="11" width="18" height="11" rx="2" stroke="currentColor" stroke-width="2"/>
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                </div>
+                <h2>Pago Seguro</h2>
+                <p class="modal-desc">Completá los datos de tu tarjeta</p>
+            </div>
+
+            <form id="pagoForm" class="modal-ultra-form">
+                <div class="input-group">
+                    <label class="input-label">Número de Tarjeta</label>
+                    <div class="input-wrapper">
+                        <div class="input-icon-box">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <rect x="1" y="4" width="22" height="16" rx="2" stroke="currentColor" stroke-width="2"/>
+                                <line x1="1" y1="10" x2="23" y2="10" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <input type="text" id="numeroTarjeta" placeholder="1234 5678 9012 3456" maxlength="19" required class="ultra-input">
+                        <div class="input-shine"></div>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label class="input-label">Nombre del Titular</label>
+                    <div class="input-wrapper">
+                        <div class="input-icon-box">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="12" cy="7" r="4" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <input type="text" id="titularTarjeta" placeholder="JUAN PEREZ" required style="text-transform: uppercase" class="ultra-input">
+                        <div class="input-shine"></div>
+                    </div>
+                </div>
+
+                <div class="input-row">
+                    <div class="input-group">
+                        <label class="input-label">Vencimiento</label>
+                        <div class="input-wrapper">
+                            <div class="input-icon-box">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" stroke="currentColor" stroke-width="2"/>
+                                    <line x1="16" y1="2" x2="16" y2="6" stroke="currentColor" stroke-width="2"/>
+                                    <line x1="8" y1="2" x2="8" y2="6" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                            </div>
+                            <input type="text" id="vencimiento" placeholder="MM/AA" maxlength="5" required class="ultra-input">
+                            <div class="input-shine"></div>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label class="input-label">CVV</label>
+                        <div class="input-wrapper">
+                            <div class="input-icon-box">
+                                <svg viewBox="0 0 24 24" fill="none">
+                                    <rect x="3" y="11" width="18" height="11" rx="2" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M7 11V7a5 5 0 0 1 10 0v4" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                            </div>
+                            <input type="text" id="cvv" placeholder="123" maxlength="4" required class="ultra-input">
+                            <div class="input-shine"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label class="input-label">DNI del Titular</label>
+                    <div class="input-wrapper">
+                        <div class="input-icon-box">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <input type="text" id="dniTitular" placeholder="12345678" maxlength="8" required class="ultra-input">
+                        <div class="input-shine"></div>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label class="input-label">Email para Comprobante</label>
+                    <div class="input-wrapper">
+                        <div class="input-icon-box">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="2"/>
+                                <polyline points="22,6 12,13 2,6" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <input type="email" id="emailPago" placeholder="tu@email.com" required class="ultra-input">
+                        <div class="input-shine"></div>
+                    </div>
+                </div>
+
+                <div class="payment-summary">
+                    <div class="summary-item">
+                        <span>Servicio:</span>
+                        <strong id="pagoServicio">-</strong>
+                    </div>
+                    <div class="summary-item">
+                        <span>Monto:</span>
+                        <strong id="pagoMonto">$0</strong>
+                    </div>
+                    <div class="summary-item total-item">
+                        <span>Total:</span>
+                        <strong id="pagoTotal">$0</strong>
+                    </div>
+                </div>
+
+                <div class="secure-info">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                    <span>Conexión segura SSL. Tus datos están protegidos.</span>
+                </div>
+
+                <div class="modal-buttons">
+                    <button type="button" class="btn-back" id="btnVolverPago">Volver</button>
+                    <button type="submit" class="ultra-button">
+                        <span class="button-bg"></span>
+                        <span class="button-content">
+                            <span>Confirmar Pago</span>
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- TOAST ULTRA -->
+    <div id="toast" class="ultra-toast"></div>
+
+    <script src="main.js"></script>
+</body>
+</html>
